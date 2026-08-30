@@ -25,10 +25,10 @@ Docker Desktop contains Docker Engine, and also has a virtual machine which make
 Download Docker Desktop and setup according to instructions provided [here](https://docs.docker.com/desktop/install/windows-install/)
 
 ### Git Clone
-Please clone [my fork of the repository](https://github.com/sarrah-basta/auto-code-rover-for-llama37b.git) instead of the original as I have made some fixes to help it work better with locally hosted models especially llama3 7B using ollama. Without these fixes the correct answers will not be obtained.
+Please clone [my fork of the repository](https://anonymous.4open.science/status/auto-code-rover-for-llama37b-ECAD) instead of the original as I have made some fixes to help it work better with locally hosted models especially llama3 7B using ollama. Without these fixes the correct answers will not be obtained.
 
 ```
-git clone https://github.com/sarrah-basta/auto-code-rover-for-llama37b.git
+git clone https://anonymous.4open.science/status/auto-code-rover-for-llama37b-ECAD
 cd auto-code-rover-for-llama37b
 ```
 

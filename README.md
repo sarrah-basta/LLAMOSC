@@ -97,7 +97,7 @@ This command will install the package in editable mode, allowing changes to be m
 Building wheels for collected packages: LLAMOSC
   Building editable for LLAMOSC (pyproject.toml) ... done
   Created wheel for LLAMOSC: filename=LLAMOSC-0.1-0.editable-py3-none-any.whl size=2633 sha256=9d91d727f73ac57f32e943a2ba7a6703cf4d10121d0ef98075b8d5c37fe4b4a2
-  Stored in directory: C:\Users\sarrah\AppData\Local\Temp\pip-ephem-wheel-cache-1u2f0e0o\wheels\4e\1f\49\6511790848ca800f7fae3bb0dbad2013b799fdf29612974710
+  Stored in directory: C:\Users\<username>\AppData\Local\Temp\pip-ephem-wheel-cache-1u2f0e0o\wheels\4e\1f\49\6511790848ca800f7fae3bb0dbad2013b799fdf29612974710
 Successfully built LLAMOSC
 Installing collected packages: LLAMOSC
 Successfully installed LLAMOSC-0.1
@@ -109,13 +109,13 @@ Run the provided script to create the toy_repo directory:
 python "Open Source Sustainibility using LLMs\create_toy_repo.py"
 ```
 
-This will create an empty calculator_project directory where the main `OREL-group/GSoC` repository was cloned.
+This will create an empty calculator_project directory where the main `LLAMOSC` repository was cloned.
 
 ### Step 3: Download and Extract `calculator_project`
 
 1. **Download `calculator_project` files from the GitHub repository:**
 
-    - Go to the [calculator_project GitHub repository](https://github.com/sarrah-basta/toy-repos-for-LLAMOSC/tree/main/calculator_project).
+    - Go to the [calculator_project GitHub repository](https://anonymous.4open.science/status/toy-repos-for-LLAMOSC-13C4).
     - Download each file within the `calculator_project` by clicking on it and then clicking the `Download` button.
 
     Alternatively, you can download all files as a zip:
@@ -135,21 +135,15 @@ After completing these steps, the directory structure should look like this:
 
 ```
 calculator_project/
-OREL-GSoC/
-├───Open Source Sustainibility using LLMs
-│   ├───Environment_Creation
-│   ├───LLAMOSC
-│   │   ├───agents
-│   │   │   └───__pycache__
-│   │   ├───scripts
-│   │   ├───simulation
-│   │   │   └───__pycache__
-│   │   └───__pycache__
-│   ├───LLAMOSC.egg-info
-│   ├───Multi_Agent_Decision_Making
-│   │   └───__pycache__
-│   └───Preliminary Design
-│       └───Assets
+LLAMOSC/
+├───Environment_Creation
+├───LLAMOSC
+│   ├───agents
+│   ├───scripts
+│   └───simulation
+├───Multi_Agent_Decision_Making
+└───Preliminary Design
+    └───Assets
 ```
 
 ## Running the LLAMOSC Graphical User Interface
@@ -217,15 +211,6 @@ The simulation assesses different metrics such as:
 
 These metrics help in evaluating the impact of various practices and their level of sustainibility of open-source communities.
 
-## Future Work
-
-- **Collaborative Issue Solving:** Implement collaboration algorithms to enable multiple agents to work together on a single issue, simulating complex teamwork dynamics. [Issue Link](https://github.com/OREL-group/GSoC/issues/64)
-- **Dynamic Issue Creation:** Utilize `IssueCreatorAgent` to dynamically generate new issues during simulation, better mimicking evolving open-source projects. [Issue Link](https://github.com/OREL-group/GSoC/issues/63)
-- **ConversationSpace (Slack Simulation):** Introduce `ConversationSpace` to replicate real-time team communications, enhancing the realism of agent interaction. [Issue Link](https://github.com/OREL-group/GSoC/issues/60)
-- **RAG Integration:** Add Retrieval-Augmented Generation capabilities to both `ConversationSpace` and GitHub Discussions for more context-aware, relevant agent interactions. [Issue Link](https://github.com/OREL-group/GSoC/issues/62)
-- **Engagement Metrics:** Incorporate metrics based on `ConversationSpace` to analyze interaction quality and collaboration levels. [Issue Link](https://github.com/OREL-group/GSoC/issues/61)
-
-## References 
 
 ## References
 

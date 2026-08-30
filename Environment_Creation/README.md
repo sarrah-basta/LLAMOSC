@@ -6,7 +6,7 @@ This README file provides instructions on how to reproduce the code for the Envi
 
 1. Make sure you have Python installed on your system.
 2. Open a terminal or command prompt.
-3. Navigate to the correct directory: `OREL-GSoC/Open Source Sustainibility using LLMs/Environment_Creation/`.
+3. Navigate to the correct directory: `LLAMOSC/Environment_Creation/`.
 4. Run the following command to create a virtual environment:
 
 ```shell
@@ -41,10 +41,10 @@ pip install -r requirements.txt
 
 *first time installation will need you to restart your pc.
 
-3. Clone [this modified fork of the auto-code-rover](https://github.com/sarrah-basta/auto-code-rover-for-llama37b.git) instead of the original as some fixes were made to help it work better with locally hosted models especially llama3 7B using ollama. Without these fixes the correct answers will not be obtained.
+3. Clone [this modified fork of the auto-code-rover](https://anonymous.4open.science/status/auto-code-rover-for-llama37b-ECAD) instead of the original as some fixes were made to help it work better with locally hosted models especially llama3 7B using ollama. Without these fixes the correct answers will not be obtained.
 
 ```shell
-git clone https://github.com/sarrah-basta/auto-code-rover-for-llama37b.git
+git clone https://anonymous.4open.science/status/auto-code-rover-for-llama37b-ECAD
 cd auto-code-rover-for-llama37b
 ```
 
